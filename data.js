@@ -151,6 +151,38 @@ window.CHECKIN_DATA = {
         }
       ],
       "firstWeek": 3
+    },
+    "project": {
+      "name": "Group Game Project",
+      "unity": "Team repository",
+      "link": "",
+      "weeks": [
+        {
+          "target": "Working prototype by the end of Day 5: the core mechanic works in your team's repository, and every team member has pushed work",
+          "evidence": "Your team's repository link showing a commit from you, a screenshot or short recording of the mechanic working, your task board with your tasks marked, and TEAM.md",
+          "questions": [
+            "Does the core mechanic work right now? What still feels wrong?",
+            "What is the biggest risk to finishing, and did your team shrink the game? What did you cut or simplify?"
+          ]
+        },
+        {
+          "target": "Vertical slice by the end of Day 10: the game can be played from start to a win or lose, even if it is ugly and uses placeholder art",
+          "evidence": "Your team's repository link showing a commit from you, a screenshot or short recording of the game running, your task board with your tasks marked, and your team's cut list",
+          "questions": [
+            "Can the game be played from start to finish right now? If not, what is missing?",
+            "What did your team cut or shrink, and why was that a good decision?"
+          ]
+        },
+        {
+          "target": "Final build by the end of Day 14: the build runs on a computer that is not yours, the repository is clean, and the trailer is already submitted",
+          "evidence": "Repository link with README, CREDITS, and TEAM.md; build link or upload confirmation; trailer link or confirmation; your individual deliverable in the repo; your known-bugs list",
+          "questions": [
+            "What feedback from another team's playtest did you act on, and what changed?",
+            "In one sentence each, what did you and each teammate contribute?"
+          ]
+        }
+      ],
+      "firstWeek": 6
     }
   },
   "order": [
@@ -158,7 +190,8 @@ window.CHECKIN_DATA = {
     "design",
     "programming",
     "development",
-    "writing"
+    "writing",
+    "project"
   ],
   "status": [
     {

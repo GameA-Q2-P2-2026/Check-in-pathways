@@ -25,6 +25,7 @@
 [data-path="programming"] { --accent: #087f5b; --tint: #dcf7ec; }
 [data-path="development"] { --accent: #b4530a; --tint: #ffebd6; }
 [data-path="writing"] { --accent: #6a3fe0; --tint: #ede6ff; }
+[data-path="project"] { --accent: #0b7285; --tint: #dcf4f8; }
 
 [hidden] { display: none !important; }
 * { box-sizing: border-box; }

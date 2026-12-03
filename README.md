@@ -3,7 +3,8 @@
 A static website for weekly check-ins that follows the 8-week class: Unity
 Essentials in weeks 1 and 2 (two check-ins), then one of four paths (Design,
 Programming, Development / Management, or Game Writing) in weeks 3 to 5 (three
-check-ins). Weeks 6 to 8 are the final group project. Students build each
+check-ins). Weeks 6 to 8 are the final group project, with three more check-ins
+(Days 5, 10, and 14) on the Group Game Project path. Students build each
 check-in and submit it from the page. The site also explains how the course is
 graded (1000 points) and links a Word check-in sheet for Essentials and for each
 path.
@@ -63,13 +64,13 @@ address into `config.js` and commit it.
 
 ## What is in this repository
 
-- `index.html`: start page (Unity Essentials first, then the four paths)
+- `index.html`: start page (Unity Essentials first, then the four paths, then the group project)
 - `checkin.html`: the check-in form for every path and week
 - `grading.html`: how students are graded
-- `data.js`: weekly targets, evidence, and questions for Essentials and each path
+- `data.js`: weekly targets, evidence, and questions for Essentials, each path, and the group project
 - `config.js`: the submit address (the only file you normally edit)
 - `style.css`, `app.js`: styling and behavior
-- `assignments/`: one Word check-in sheet for Essentials and one per path
+- `assignments/`: one Word check-in sheet for Essentials and one per path, plus the Group Game Project guidelines and check-in sheet
 
 No student information is stored in this repository. Drafts stay in the
 student's own browser until they submit.
